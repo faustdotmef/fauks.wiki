@@ -1,4 +1,4 @@
 Welcome to the fauks wiki!
 
-[[fauks alphabet|alphabet]]
+[[fauks alphabet|alphabet]]\\
 [[fauks numerals|The numerals]]
