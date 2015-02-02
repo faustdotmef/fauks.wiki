@@ -1,0 +1,11 @@
+|fauks|русский|english|
+|larg	|размер|size|
+|large	|большой|big|
+|largo	|средний|medium|
+|larga	|маленький|small|
+|larger	|больше|bigger|
+|largor	|среднее|more medium|
+|largar	|меньше|smaller|
+|largest|самый большой|biggest|
+|largost|самый средний|most medium|
+|largast|самый маленький|smallest|
