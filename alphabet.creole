@@ -1,0 +1,38 @@
+main alphabet
+|#|fauks|русский|word|
+|1|a	|а|father|
+|2|b	|б|bagel|
+|3|c	|ш|shark|
+|4|d	|д|desk|
+|5|e	|э||
+|6|f	|ф|fat|
+|7|g	|г|great|
+|8|h	|х|khaled|
+|9|i	|ы|machine|
+|10|j	|ж|measure|
+|11|k	|к|kill|
+|12|l	|л|lake|
+|13|m	|м|maybe|
+|14|n	|н|neck|
+|15|o	|о|open|
+|16|p	|п|stop|
+|-|q	|резерв|-|
+|17|r	|р|raven|
+|18|s	|с|snake|
+|19|t	|т|tarp|
+|20|u	|у|moon|
+|21|v	|в|vast
+|-|w	|резерв|-|
+|22|x	|й||
+|23|y	|ь||
+|24|z	|з|ooze|
+
+составные буквы	
+|русский|fauks|
+|щ	|cy|
+|ч	|tc|
+|ч мягкая|tcy|
+|ц	|ts|
+|ц мягкая|tsy|
+|ж мягкая|jy|
+|я,е,ё,ю,и(йи)|xa,xe,xo,xu,xi|
