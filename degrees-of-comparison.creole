@@ -9,3 +9,18 @@
 |largest|самый большой|biggest|
 |largost|самый средний|most medium|
 |largast|самый маленький|smallest|
+
+менее очевидный пример
+less obvious example
+
+|fauks| русский| english|
+|apl	|яблоко| apple|
+|aple	|яблочный| applish|
+|aplo	|средн. яблочности| medium applish|
+|apla	|не яблочный| not applish|
+|apler	|более яблочный| more applish|
+|aplor	|более ср. ябл-ти| more meduim applish|
+|aplar	|менее яблочный| less applish|
+|aplest	|самый яблочный| most applish|
+|aplost	|самой ср. ябл-сти| most medium applish|
+|aplast	|самый не яблочный| least applish|
