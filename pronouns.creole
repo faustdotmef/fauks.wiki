@@ -2,3 +2,13 @@
 |1	|am	|ames|
 |2	|ar	|ares|
 |3	|is	|ises|
+
+разделение по полу работает в соответствии с положениями языка - через добавление буквы о для мужского пола и а для женского.
+
+|singular|plural| 
+|amo | amos|
+|ama | amas|
+|aro | aros|
+|ara | aras|
+|iso | isos|
+|isa | isas|
