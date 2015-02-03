@@ -2,5 +2,5 @@ Welcome to the fauks wiki!
 
 [[alphabet|alphabet]]\\
 [[numerals|numerals]]\\
-[[degrees of comparison|degrees of comparison]]\\
-[[pronouns|pronouns]]
+[[pronouns|pronouns]]\\
+[[degrees of comparison|degrees of comparison]]
