@@ -1,0 +1,4 @@
+|person	|singular|plural|
+|1	|am	|ames|
+|2	|ar	|ares|
+|3	|is	|ises|
