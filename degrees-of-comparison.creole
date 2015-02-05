@@ -13,9 +13,9 @@
 менее очевидный пример
 less obvious example
 
-|fauks| русский| english|
-|apl	|яблоко| apple|
-|aple	|яблочный| applish|
+|fauks  |русский| english|
+|apl	|яблоко| an apple|
+|aple	|яблочный| 'applish'|
 |aplo	|средн. яблочности| medium applish|
 |apla	|не яблочный| not applish|
 |apler	|более яблочный| more applish|
