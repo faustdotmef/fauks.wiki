@@ -4,7 +4,7 @@ main alphabet
 |2|b	|б|bagel|
 |3|c	|ш|shark|
 |4|d	|д|desk|
-|5|e	|э||
+|5|e	|э|tell|
 |6|f	|ф|fat|
 |7|g	|г|great|
 |8|h	|х|khaled|
@@ -24,7 +24,7 @@ main alphabet
 |21|v	|в|vast
 |-|w	|reserved|-|
 |22|x	|й|high|
-|23|y	|ь||
+|23|y	|ь|softens consonants|
 |24|z	|з|ooze|
 
 составные буквы	
