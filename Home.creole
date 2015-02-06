@@ -1,5 +1,9 @@
 Welcome to the fauks wiki!
 
+first of all i have to make an easy system for words converting. things, properties and actions must have one common and unchangeable root. probably it will make words longer so i have to shorten root words to 1-2 syllables.
+
+
+
 [[alphabet|alphabet]]\\
 [[numerals|numerals]]\\
 [[pronouns|pronouns]]\\
