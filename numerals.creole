@@ -28,17 +28,33 @@ i've toke numbers' names from english in order to make them easy to remember. na
 
 есть сомнения по поводу этой системы порядков. даже в таком виде она намного короче, чем числительные в русском, английском и испанском языках, но можно ещё улучшить. например перейдя на трёхпорядковый цикл как в системе си (кило, мега, гига и т.д.) или на свой пятипорядковый цикл. первое, кстати, позволит оперировать цифрами до 27 порядка, второе - до 45 порядка. например va ri te nar = 138*10^45. целесообразность под сомнением - люди редко оперируют такими большими числами.
 
+|number|fauks|english|русский|
+|0|ze|zero|нулевой|
+|1|va|one|один|
+|2|tu|two|два|
+|3|ri|three|три|
+|4|fo|four|четыре|
+|5|fa|five|пять|
+|10|var|ten|десять|
+|11|var va|eleven|одиннадцать|
+|12|var tu|twelve|двенадцать|
+|13|var ri|thirteen|тринадцать|
+|14|var fo|fourteen|четырнадцать|
+|15|var fa|fifteen|пятнадцать|
+|20|tuvar|twenty|двадцать|
+|100|tur|hundred|сто|
+|200|ritur|two hundred|триста|
+|321|ritur tuvar va|three hundred twenty one|триста двадцать первый|
+|1000|rir|thousand|тысяча|
+|1 20000|vafar tufor|one hundred twenty thousand|сто двадцать тысяч|
 
 ordinal numbers / порядковые числительные
 
+there is no such thing in fauks. you just add "num" before number.\\
+их нет в фауксе. просто добавьте "num" перед цифрой.
+
 |number|fauks|english|русский|
+|0|num ze|zeroeth|нулевой|
 |1|num va|first|первый|
 |2|num tu|second|второй|
 |3|num ri|third|третий|
-|4|num fo|fourth|четвёртый|
-|5|num fa|fifth|пятый|
-|10|num var|tenth|десятый|
-|20|num tuvar|twentieth|двадцатый|
-|100|num tur|hundredth|сотый|
-|300|num ritur|three hundredth|трёхсотый|
-|321|num ritur tuvar va|three hundred twenty first|триста двадцать первый|
