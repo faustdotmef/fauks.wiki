@@ -44,7 +44,7 @@ i've toke numbers' names from english in order to make them easy to remember. na
 |20|tuvar|twenty|двадцать|
 |100|tur|hundred|сто|
 |200|ritur|two hundred|триста|
-|321|ritur tuvar va|three hundred twenty one|триста двадцать первый|
+|321|ritur tuvar va|three hundred twenty one|триста двадцать один|
 |1000|rir|thousand|тысяча|
 |1 20000|vafar tufor|one hundred twenty thousand|сто двадцать тысяч|
 
