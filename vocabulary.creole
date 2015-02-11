@@ -6,4 +6,4 @@ root word should be longer than 3 keyboard chords in qwerty layout\\
 |so-lu-cn|solution|solución|решение||
 |ri-zn|reason|razón|причина||
 |k-id|kid|nino|ребёнок| k-ido - boy, k-ida - girl|
-|si-bl|sibling|||no analogues|
+|si-b|sibling|||no analogues, si-ba - sister, si-bo - brother|
