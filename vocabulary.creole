@@ -1,0 +1,9 @@
+root word should be longer than 3 keyboard chords in qwerty layout\\
+основа слова не должна занимать больше трёх аккордов на клавиатуре в qwerty раскладке.
+
+|fa-uks|english|espanol|русский|co-me-nt|
+|a-rti-kl|article|articulo|статья||
+|so-lu-cn|solution|solución|решение||
+|ri-zn|reason|razón|причина||
+|k-id|kid|nino|ребёнок| k-ido - boy, k-ida - girl|
+|si-bl|sibling|||no analogues|
