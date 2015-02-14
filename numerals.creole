@@ -1,8 +1,4 @@
-цифры
-
-обозначение цифр было взято из английского, чтобы облегчить запоминание. кроме 8, потому что хочу привести названия цифр к стандарту "две буквы - первая согласная, вторая гласная".
-
-i've toke numbers' names from english in order to make them easy to remember. name of number in fauks is first syllable of number except 8 because i want to name numbers in one standard - "two letters - consonant and vowel"
+**numbers/цифры**
 
 |ze	|0|
 |va	|1|
@@ -15,7 +11,12 @@ i've toke numbers' names from english in order to make them easy to remember. na
 |te	|8|
 |na	|9|
 
-порядки
+названия цифр - обрезанные названия из английского языка, чтобы облегчить запоминание. кроме 8, потому что хочу привести названия цифр к стандарту "две буквы - первая согласная, вторая гласная".
+
+i've toke numbers' names from english in order to make them easy to remember. name of number in fauks is first syllable of number except 8 because i want to name numbers in one standard - "two letters - consonant and vowel"
+
+**порядки**
+
 |var	|10|
 |tur	|100|
 |rir	|1000|
@@ -35,8 +36,6 @@ i've toke numbers' names from english in order to make them easy to remember. na
 |kse	|0.00000 01|
 |kte	|0.00000 001|
 |kna	|0.00000 0001|
-
-есть сомнения по поводу этой системы порядков. даже в таком виде она намного короче, чем числительные в русском, английском и испанском языках, но можно ещё улучшить. например перейдя на трёхпорядковый цикл как в системе си (кило, мега, гига и т.д.) или на свой пятипорядковый цикл. первое, кстати, позволит оперировать цифрами до 27 порядка, второе - до 45 порядка. например va ri te nar = 138*10^45. целесообразность под сомнением - люди редко оперируют такими большими числами.
 
 |number|fauks|english|русский|
 |0|ze|zero|ноль|
@@ -58,7 +57,9 @@ i've toke numbers' names from english in order to make them easy to remember. na
 |1000|rir|thousand|тысяча|
 |1 20000|vafar tufor|one hundred twenty thousand|сто двадцать тысяч|
 
-ordinal numbers / порядковые числительные
+есть сомнения по поводу этой системы порядков. даже в таком виде она намного короче, чем числительные в русском, английском и испанском языках, но можно ещё улучшить. например перейдя на трёхпорядковый цикл как в системе си (кило, мега, гига и т.д.) или на свой пятипорядковый цикл. первое, кстати, позволит оперировать цифрами до 27 порядка, второе - до 45 порядка. например va ri te nar = 138*10^45. целесообразность под сомнением - люди редко оперируют такими большими числами.
+
+**ordinal numbers / порядковые числительные**
 
 there is no such thing in fauks. you just add "num" before number.\\
 их нет в фауксе. просто добавьте "num" перед цифрой.
