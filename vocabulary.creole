@@ -27,7 +27,11 @@ root word should not be longer than 3 keyboard chords in qwerty layout\\
 |san|sun|sol|солнце||
 |lu-na|moon|luna|луна||
 |me-sej|message|mensaje|сообщение||
-||dream|sueno|||
+|sli-p|sleep|sueno|сон|like in 'more sleep is good for you'|
+|d-rim|drean|ensueno|сновидение|sleep visions|
+||dream|duerma|мечта|like in 'i dream of becoming an astronaut' probably should merge it with desire|
+|re-st|rest|descanso|отдых|have to check it again when i will add another meaning|
+||||||
 ||||||
 ||||||
 ||||||
