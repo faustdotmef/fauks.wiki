@@ -1,7 +1,7 @@
-root word should be longer than 3 keyboard chords in qwerty layout\\
+root word should not be longer than 3 keyboard chords in qwerty layout\\
 основа слова не должна занимать больше трёх аккордов на клавиатуре в qwerty раскладке.
 
-|fa-uks|english|espanol|русский|co-me-nt|
+|fa-uks|english|espanol|русский|comment|
 |ati-kl|article|articulo|статья||
 |so-lu-cn|solution|solución|решение||
 |ri-zn|reason|razón|причина||
@@ -13,7 +13,21 @@ root word should be longer than 3 keyboard chords in qwerty layout\\
 |hor|horse|caballo|лошадь|+2 genders, check is hor is abbreviation for horizon|
 |ri-val|rival|rival|соперник|+2 genders|
 |ani-mal|animal|animal|животное|+2 genders|
-|lau|law|ley|закон||
-||meaning|significado|смысл||
-
+|lau|law|ley|закон|changed word a little to put it in one cord|
+|mi-nin|meaning|significado|смысл|like meaning of word|
+|lat|light|luz|свет|like sunlight, not lightweight|
+|pr-oje-kt|project|proyecto|проект|probably it's possible to shorten up to 'pr-oje'|
+|kue-cn|question|pregunto|вопрос|probably 'kve-cn' is better|
+|dia|day|dia|день||
+|adi-a|night|noche|ночь||
+|bor-n|birth|nacimiento|рождение||
+|abor-n|death|muerte|смерть||
+|kan-tri|country|pais|страна|not like village|
+|ge-xm|game|juego|игра||
+|san|sun|sol|солнце||
+|lu-na|moon|luna|луна||
+|me-sej|message|mensaje|сообщение||
+||dream|sueno|||
+||||||
+||||||
 ||||||
