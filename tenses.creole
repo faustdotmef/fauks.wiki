@@ -1,0 +1,15 @@
+not ready yet. but there won't be overcomplicated english tense system. most probably it will be like this
+
+infinitive: i am not want do this\\
+future: i will do this\\
+present: i am do this\\
+past: i was do this
+
+ещё не готово, но система времён будет близка русскому варианту. скорее всего будет выглядеть так
+
+неопределённое: я не хочу делать это
+прошлое: я был делать это
+настоящее: я есть делать это
+будущее: я буду делать это
+
+было бы неплохо оставить корни глаголов без изменений. с другой стороны это может занять больше символов для формирования конструкции.
