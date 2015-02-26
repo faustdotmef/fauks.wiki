@@ -45,6 +45,16 @@ root word should not be longer than 3 keyboard chords in qwerty layout\\
 |ba-x|purchase|compra|покупка||
 |hel-p|help|ayuda|помощь||
 |ha-ng-er|hunger|hambre|голод||
-||||||
+|dia bo-rn|birthday|cumpleanos|день рождения||
+|nov|new|noticia|новость|as in news, not as in 'new thing'|
+|ta-xm|time|tiempo|время||
+|grib|mushrum|seta|гриб||
+|vo-lf|wolf|lobo|волк|+2 genders|
+|bra-user|browser|navegador|обозреватель|er suffix|
+|hod|turn|turno|ход|probably will have to change it|
+|bri-dj|bridge|puente|мост||
+|tru-s|truth|verdad|правда||
+|venj|forgiveness|perdon|прощение||
+|a-venj|revenge|venganza|месть||
 ||||||
 ||||||
