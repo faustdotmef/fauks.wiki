@@ -13,3 +13,14 @@ past: i was do this
 будущее: я буду делать это
 
 было бы неплохо оставить корни глаголов без изменений. с другой стороны это может занять больше символов для формирования конструкции.
+
+ещё один вариант конструкции
+
+luk = sight\\
+luko = lookable\\
+infinitive: lukar (to look)\\
+future: lukat (i will look)\\
+present: luku (i look)\\
+past: luken (i have looked)
+
+the good system exists in esperanto. i just have to find if i can make it better somehow.
