@@ -1,6 +1,11 @@
 root word should not be longer than 3 keyboard chords in qwerty layout\\
 основа слова не должна занимать больше трёх аккордов на клавиатуре в qwerty раскладке.
 
+продумать суффиксы для:
+место для (кухня, ринг)
+род занятий (повар, боксёр, коммунист)
+возможность делать (читабельный)
+
 |fa-uks|english|espanol|русский|comment|
 |ati-kl|article|articulo|статья||
 |so-luc|solution|solución|решение||
