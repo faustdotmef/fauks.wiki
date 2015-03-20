@@ -16,17 +16,17 @@ root word should not be longer than 3 keyboard chords in qwerty layout\\
 |dok|doctor|doctor|доктор|+2 genders|
 |ket|cat|gato|кошка|+2 genders|
 |me-n|man|humano|человек|+2 genders|
-|hor|horse|caballo|лошадь|+2 genders, check if hor is abbreviation for horizon|
+|hors|horse|caballo|лошадь|+2 genders, check if hor is abbreviation for horizon|
 |ri-val|rival|rival|соперник|+2 genders|
 |eni-mal|animal|animal|животное|+2 genders|
 |lau|law|ley|закон|changed word a little to put it in one cord|
 |mi-nin|meaning|significado|смысл|like meaning of word|
 |lat|light|luz|свет|like sunlight, not lightweight|
 |pr-oje-kt|project|proyecto|проект|probably it's possible to shorten up to 'pr-oje'|
-|kve-c|question|pregunto|вопрос||
-|akv-ec|answer|respuesta|ответ||
+|kv-ecn|question|pregunto|вопрос||
+|akv-ecn|answer|respuesta|ответ||
 |dia|day|dia|день||
-|adi-a|night|noche|ночь||
+|adia|night|noche|ночь||
 |bor-n|birth|nacimiento|рождение||
 |abor-n|death|muerte|смерть||
 |kan-tri|country|pais|страна|not like village|
@@ -39,10 +39,10 @@ root word should not be longer than 3 keyboard chords in qwerty layout\\
 |du-erm|dream|duerma|мечта|like in 'i dream of becoming an astronaut' probably should merge it with desire|
 |re-st|rest|descanso|отдых|have to check it again when i will add another meaning|
 |are-st||||oh damn|
-|gual|goal|meta|цель||
+|goal|goal|meta|цель||
 |tebt|debt|deuda|долг|and again small 'fix' to decrease number of chords in 3 times|
 |fes|face|cara|лицо||
-|vo-rd|word|palabra|слово||
+|vo-rt|word|palabra|слово||
 |ta-tu|tattoo|tatuaje|татуировка||
 |tin-g|thing|cosa|вещь||
 |xi-er|year|ano|год||
