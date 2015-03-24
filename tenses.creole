@@ -22,5 +22,3 @@ infinitive: lukar (to look)\\
 future: lukat (i will look)\\
 present: luku (i look)\\
 past: luken (i have looked)
-
-the good system exists in esperanto. i just have to find if i can make it better somehow.
